@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+
+# Local IDE / OS files
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Environment variables & secrets
+.env
+
+# Downloaded datasets & saved model artifacts (for future milestones)
+scikit_learn_data/
+data/
+*.pkl
+*.joblib
